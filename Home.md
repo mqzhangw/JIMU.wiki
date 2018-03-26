@@ -33,29 +33,29 @@ compileComponent=readercomponent,sharecomponent
 
 ## 如何进行组件间数据传输
 
-[数据交互](https://github.com/luojilab/DDComponentForAndroid/wiki/1%E3%80%81%E7%BB%84%E4%BB%B6%E6%95%B0%E6%8D%AE%E4%BA%A4%E4%BA%92)
+[数据交互](https://github.com/mqzhangw/AndroidComponent/wiki/1%E3%80%81%E7%BB%84%E4%BB%B6%E6%95%B0%E6%8D%AE%E4%BA%A4%E4%BA%92)
 
 ## 如何进行组件间UI跳转
 
-[UI跳转](https://github.com/luojilab/DDComponentForAndroid/wiki/2%E3%80%81UI%E8%B7%B3%E8%BD%AC)
+[UI跳转](https://github.com/mqzhangw/AndroidComponent/wiki/2%E3%80%81UI%E8%B7%B3%E8%BD%AC)
 
 ## 如何兼容Arouter
 
 demo中有分支master-arouter，具体示例了如何使用Arouter
 
-[如何使用ARouter](https://github.com/luojilab/DDComponentForAndroid/wiki/3%E3%80%81%E5%A6%82%E4%BD%95%E4%BD%BF%E7%94%A8ARouter)
+[如何使用ARouter](https://github.com/mqzhangw/AndroidComponent/wiki/3%E3%80%81%E5%A6%82%E4%BD%95%E4%BD%BF%E7%94%A8ARouter)
 
 ## kotlin组件如何配置
 
 kotlin组件的配置与Java组件基本是一致的，主要区别在apt的命令上有点区别
 
-[kotlin组件配置](https://github.com/luojilab/DDComponentForAndroid/wiki/4%E3%80%81kotlin%E5%A6%82%E4%BD%95%E9%85%8D%E7%BD%AE)
+[kotlin组件配置](https://github.com/mqzhangw/AndroidComponent/wiki/4%E3%80%81kotlin%E5%A6%82%E4%BD%95%E9%85%8D%E7%BD%AE)
 
 ## 项目改造大致流程
 
 项目改造是个庞大的工程，开始之前可以参考一张经验图
 
-[项目改造大致流程](https://github.com/luojilab/DDComponentForAndroid/wiki/5%E3%80%81%E9%A1%B9%E7%9B%AE%E6%94%B9%E9%80%A0%E5%A4%A7%E8%87%B4%E6%B5%81%E7%A8%8B)
+[项目改造大致流程](https://github.com/mqzhangw/AndroidComponent/wiki/5%E3%80%81%E9%A1%B9%E7%9B%AE%E6%94%B9%E9%80%A0%E5%A4%A7%E8%87%B4%E6%B5%81%E7%A8%8B)
 
 ## 官方讨论群
 AndroidComponent的讨论群，群号693097923，欢迎大家加入：
