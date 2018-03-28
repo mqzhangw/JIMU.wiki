@@ -58,7 +58,7 @@ kotlin组件的配置与Java组件基本是一致的，主要区别在apt的命�
 [项目改造大致流程](https://github.com/mqzhangw/AndroidComponent/wiki/5%E3%80%81%E9%A1%B9%E7%9B%AE%E6%94%B9%E9%80%A0%E5%A4%A7%E8%87%B4%E6%B5%81%E7%A8%8B)
 
 ## 官方讨论群
-AndroidComponent的讨论群，群号693097923，欢迎大家加入：
+JIMU的讨论群，群号693097923，欢迎大家加入：
 
-![进群请扫码](http://upload-images.jianshu.io/upload_images/6650461-45da9dd9dc2a79b2.png?imageMogr2/auto-orient/strip%7CimageView2/2/w/1240)
+![进群请扫码](https://upload-images.jianshu.io/upload_images/6650461-6adc3ed96ebd8d70.png?imageMogr2/auto-orient/strip%7CimageView2/2/w/1240)
 
