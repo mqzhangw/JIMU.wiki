@@ -10,7 +10,9 @@ UI跳转 [Android彻底组件化—UI跳转升级改造](https://www.jianshu.com
 
 使用ARouter [android彻底组件化—UI跳转升级改造](https://www.jianshu.com/p/aa17cf4b2dca)
 
-UIRouter详解（一）[组件化方案：JIMU之UI路由（一)](https://www.jianshu.com/p/6649cbb8cc62)
+UIRouter详解（一）[组件化方案：JIMU之UI路由(一)](https://www.jianshu.com/p/6649cbb8cc62)
+
+UIRouter详解（二）[组件化方案：JIMU之UI路由(二)](https://www.jianshu.com/p/83bf09069c1f)
 
 
 
