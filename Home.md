@@ -14,6 +14,7 @@ UIRouter详解（一）[组件化方案：JIMU之UI路由(一)](https://www.jian
 
 UIRouter详解（二）[组件化方案：JIMU之UI路由(二)](https://www.jianshu.com/p/83bf09069c1f)
 
+理解组件化[组件化方案：JIMU之再看组件化](https://www.jianshu.com/p/d53e28724141) *JIMU未必是最好的组件化方案，JIMU中也有很多不足，希望各位在组件化学习、研究中能更加透彻的理解组件化，并避免在JIMU的一些折中做法中陷入困惑*
 
 
 ## 单独调试和集成调试
